@@ -1,0 +1,5 @@
+C:\Users\18800>diskpart
+
+DISKPART> create vdisk file=C:\Users\18800\Desktop\OS_CODES\VDisk.vhd maximum=10 type=fixed
+
+C:\Users\18800>dd if=C:\Users\18800\Desktop\OS_CODES\Chapter1\hello.bin of=C:\Users\18800\Desktop\OS_CODES\VDisk.vhd bs=512 count=1 conv=notrunc

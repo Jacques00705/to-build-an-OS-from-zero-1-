@@ -1,0 +1,5 @@
+C:\Users\18800>dd if=disp.bin of=C:\Users\18800\Desktop\OS_CODES\VDisk.vhd bs=512 count=1 conv=notrunc
+
+C:\Users\18800\Desktop\OS_CODES\Chapter2> nasm .\disp.asm -o disp.bin
+
+dd if=disp.bin of=C:\Users\18800\Desktop\OS_CODES\VDisk.vhd bs=512 count=1 conv=notrunc
